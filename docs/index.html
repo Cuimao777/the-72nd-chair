@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081719">
+<meta name="description" content="Choose any of 72 feline musicians. Listen to their part on the complete concert clock. A bilingual production study by Cuimao.">
+<meta property="og:title" content="The 72nd Chair · The ChatGPT Orchestra">
+<meta property="og:image" content="https://cuimao777.github.io/the-72nd-chair/img/poster.jpg">
+<title>The 72nd Chair · 第 72 席</title>
+<link rel="icon" href="faces/72.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="program.js"></script>
+<script defer src="listen.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><span aria-hidden="true">✳</span> THE CHATGPT ORCHESTRA</div>
+  <nav><a href="https://github.com/Cuimao777/the-72nd-chair" id="source">GitHub ↗</a>
+  <button id="lang" type="button" lang="zh">中文</button></nav>
+</header>
+<main>
+  <section class="mast">
+    <img src="img/poster.jpg" width="1920" height="1080" alt="The 72nd Chair · Jingle Bells">
+    <div class="lead">
+      <p class="eyebrow" data-e="A Christmas Eve concert" data-z="圣诞夜音乐会"></p>
+      <h1 data-e="The 72nd Chair" data-z="第 72 席"></h1>
+      <p class="subtitle" data-e="GPT‑6.3 re-orchestrated Jingle Bells in Codex, chose the players, wrote a part for each chair and directed the virtual performance. Pick a cat to hear what it played." data-z="GPT‑6.3 在 Codex 中为《铃儿响叮当》重新编配，安排乐手，逐席写分谱，再按谱驱动虚拟演奏。点一只猫，就能听见它自己的那一轨。"></p>
+      <button class="gold" id="fullPlay" data-e="▶  Hear the full orchestra" data-z="▶  听全团演奏"></button>
+      <a id="download" href="https://github.com/Cuimao777/the-72nd-chair/releases" data-e="Film &amp; project files ↗" data-z="影片和工程文件 ↗"></a>
+    </div>
+  </section>
+  <section aria-labelledby="mapTitle" id="hall">
+    <div class="section-title">
+      <div><p class="eyebrow" data-e="I  /  The listening room" data-z="第一幕  /  听音室"></p>
+      <h2 id="mapTitle" data-e="Who’s playing?" data-z="谁在演奏？"></h2></div>
+      <p class="soft" data-e="Select a chair to solo it at the current time. Use “Next cue” to skip a rest." data-z="点座位，在当前时刻独听。遇到休止，可以直接跳到下一次起音。"></p>
+    </div>
+    <div class="studio">
+      <div class="map">
+        <div class="key" id="key"></div>
+        <div class="stage-wrap" id="stageWrap">
+        <svg id="stage" role="group" aria-labelledby="mapTitle" viewBox="0 0 1040 500" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#e0be83" stroke-opacity=".15">
+            <ellipse cx="520" cy="510" rx="505" ry="490"/>
+            <ellipse cx="520" cy="510" rx="448" ry="430"/>
+            <ellipse cx="520" cy="510" rx="373" ry="371"/>
+            <ellipse cx="520" cy="510" rx="300" ry="320"/>
+            <ellipse cx="520" cy="510" rx="222" ry="249"/>
+            <ellipse cx="520" cy="510" rx="150" ry="195"/>
+            <path d="M520 476V15 M72 155L520 476 968 155" stroke-dasharray="2 10"/>
+          </g>
+          <g id="seats"></g>
+          <g id="podium" transform="translate(520 443)" aria-hidden="true"><circle r="28" fill="#0b2020" stroke="#b38e51"/><path d="M-10 8L10 -12 M-12 10L-7 5" stroke="#f7de9d" stroke-linecap="round" stroke-width="3"/><path d="M-9 -10v9m-4 -5h8" stroke="#f7de9d" stroke-width="2"/></g>
+        </svg>
+        </div>
+        <div class="map-foot"><span data-e="Audience view · Stage coordinates" data-z="观众视角 · 舞台坐标"></span><span data-e="72 players + conductor" data-z="72 位乐手与指挥"></span></div>
+      </div>
+      <aside aria-live="polite">
+        <div class="profile">
+          <img id="face" width="144" height="144" src="faces/72.webp" alt="">
+          <div><p class="eyebrow" id="chairNo"></p><h3 id="who"></h3><p id="facts"></p></div>
+        </div>
+        <label class="sr" for="pick" data-e="Choose a player" data-z="选择乐手"></label>
+        <select id="pick"></select>
+        <div id="compare"><button id="all"></button><button id="one"></button></div>
+        <p class="hint" id="gain"></p>
+      </aside>
+    </div>
+    <div class="transport">
+      <audio preload="none" id="sound"></audio>
+      <button type="button" id="play" class="gold circle" aria-label="Play">▶</button>
+      <div class="timeline">
+        <div class="axis"><span id="clock">00:00.000</span><span id="hear"></span><span>02:27.250</span></div>
+        <div id="display"><canvas id="wave" width="1920" height="92"></canvas><span id="line"></span>
+          <input id="scrub" aria-label="Time" type="range" min="0" max="147.25" step="0.001" value="0">
+        </div>
+      </div>
+      <button id="next" class="pill" data-e="Next cue  ↦" data-z="下次起音  ↦"></button>
+    </div>
+    <p id="warning" role="status"></p>
+    <div id="moments">
+      <button data-t=".67" data-p="72"><b>00:01</b><span data-e="The first glass" data-z="第一只水晶杯"></span></button>
+      <button data-t="4.01" data-p="1"><b>00:04</b><span data-e="First violin, chair 01" data-z="第一小提琴第 1 席"></span></button>
+      <button data-t="4.01" data-p="2"><b>00:04</b><span data-e="Its neighbour, chair 02" data-z="相邻的第 2 席"></span></button>
+      <button data-t="78.88" data-p="0"><b>01:19</b><span data-e="The clock stops" data-z="发条停止"></span></button>
+      <button data-t="81.75" data-p="72"><b>01:22</b><span data-e="Chair 72 returns" data-z="第 72 席再次响起"></span></button>
+      <button data-t="117.22" data-p="0"><b>01:57</b><span data-e="Final tutti" data-z="最后的齐奏"></span></button>
+    </div>
+  </section>
+  <section id="score">
+    <div class="section-title">
+      <div><p class="eyebrow" data-e="II  /  13,657 cues" data-z="第二幕  /  13,657 个演奏事件"></p>
+      <h2 data-e="Read the rests" data-z="看见休止"></h2></div>
+      <p class="soft" data-e="Each row is one player. Marks span the scheduled gates. Click any row to listen there." data-z="一行对应一位乐手。色块长度代表演奏事件的计划时值。点任意一行，在对应时刻独听。"></p>
+    </div>
+    <div class="score-box">
+      <div class="dur"><span>00:00</span><span>00:30</span><span>01:00</span><span>01:30</span><span>02:00</span><span>02:27</span></div>
+      <div class="sheet">
+        <div id="rowLabels"></div>
+        <div id="paper">
+          <canvas id="roll" width="2400" height="1152" aria-label="72-part cue timeline"></canvas>
+          <span id="selected"></span><span id="needle"></span><div id="guide" hidden></div>
+        </div>
+      </div>
+    </div>
+    <p id="explain" class="soft" data-e="At 01:19.755 there is a 2.310-second gap in new cues. Chair 72 restarts the music. The harp joins 3.753 seconds later. Reverberation and stage sounds continue through some rests." data-z="01:19.755 起，全团暂停起音 2.310 秒。第 72 席先响，3.753 秒后竖琴接上。休止期间仍可能听见厅堂余响和舞台音效。"></p>
+  </section>
+  <section class="finale">
+    <img src="img/film.jpg" loading="lazy" alt="Concert film, frame 145" width="1280" height="720">
+    <div><p class="eyebrow" data-e="III  /  Behind the stage" data-z="第三幕  /  幕后"></p>
+    <h2 data-e="From score to screen" data-z="从分谱到银幕"></h2>
+    <p data-e="219 cats, 64 shots and 3,534 frames. Blender Cycles rendered the final sequence in 5 h 25 min 43 s on up to eight RTX PRO 6000 GPUs. See the score data, the fur experiment and the sample-by-sample mix test." data-z="219 只猫、64 个镜头、3,534 帧。Blender Cycles 峰值同时使用 8 张 RTX PRO 6000，用 5 小时 25 分 43 秒完成终版序列。仓库里有分谱数据、毛发对照实验和逐采样混音核验。"></p>
+    <a id="study" href="https://github.com/Cuimao777/the-72nd-chair" data-e="Read the study ↗" data-z="阅读技术报告 ↗"></a></div>
+  </section>
+</main>
+<footer><p data-e="An independent fictional concert. Music by James Pierpont. GPT‑6.3 in Codex directed the arrangement and virtual performance. Instrument sounds, phrases and effects by Sound. Body motion by NVIDIA Kimodo. No endorsement by OpenAI or NVIDIA." data-z="独立制作的虚构音乐会。原曲 James Pierpont。GPT‑6.3 在 Codex 中负责重新编配与虚拟演奏。器乐音色、乐句和现场效果由 Sound 生成。身体动作来自 NVIDIA Kimodo。本片未经 OpenAI 或 NVIDIA 官方背书。"></p><a href="https://github.com/Cuimao777">CUIMAO ↗</a></footer>
+</body>
+</html>
