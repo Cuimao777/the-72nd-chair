@@ -124,8 +124,8 @@ function tick(){
 function fail(){
   wantPlay=false;mark();
   $('warning').textContent=L(
-    'Audio could not start. Press Play to retry or download the lossless film from Releases.',
-    '音频没有启动，请点播放重试，或在 Releases 下载无损多轨版。');
+    'Audio could not start. Check your connection and press Play to retry.',
+    '音频没有启动，请检查网络后按播放键重试。');
 }
 function attempt(){
   const id=runId;
@@ -204,4 +204,24 @@ function drawRoll(){
   cv.onpointerleave=()=>{$('guide').hidden=true;};
   cv.onclick=e=>{const {n,t}=locate(e);select(n,true,t);};
 }
+let resetCopy;
+$('share').onclick=async()=>{
+  const u=new URL('https://cuimao777.github.io/the-72nd-chair/');
+  u.searchParams.set('lang',zh?'zh':'en');
+  if(active)u.searchParams.set('seat',active);
+  u.searchParams.set('t',pos.toFixed(3));
+  u.hash='hall';
+  const field=$('permalink');
+  clearTimeout(resetCopy);
+  field.hidden=true;
+  try{
+    await navigator.clipboard.writeText(u.href);
+    $('copied').textContent=L('Copied','已复制');
+    resetCopy=setTimeout(()=>{$('copied').textContent='';},2600);
+  }catch{
+    field.hidden=false; field.value=u.href;
+    field.focus(); field.select();
+    $('copied').textContent=L('Copy this link','请复制下方链接');
+  }
+};
 drawRoll(); translate();

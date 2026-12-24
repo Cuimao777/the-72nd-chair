@@ -27,7 +27,7 @@
       <h1 data-e="The 72nd Chair" data-z="第 72 席"></h1>
       <p class="subtitle" data-e="GPT‑6.3 re-orchestrated Jingle Bells in Codex, chose the players, wrote a part for each chair and directed the virtual performance. Pick a cat to hear what it played." data-z="GPT‑6.3 在 Codex 中为《铃儿响叮当》重新编配，安排乐手，逐席写分谱，再按谱驱动虚拟演奏。点一只猫，就能听见它自己的那一轨。"></p>
       <button class="gold" id="fullPlay" data-e="▶  Hear the full orchestra" data-z="▶  听全团演奏"></button>
-      <a id="download" href="https://github.com/Cuimao777/the-72nd-chair/releases" data-e="Film &amp; project files ↗" data-z="影片和工程文件 ↗"></a>
+      <a id="download" href="https://github.com/Cuimao777/the-72nd-chair/blob/main/data/chairs.csv" data-e="Meet all 72 players ↗" data-z="查看 72 席名单 ↗"></a>
     </div>
   </section>
   <section aria-labelledby="mapTitle" id="hall">
@@ -79,6 +79,12 @@
       <button id="next" class="pill" data-e="Next cue  ↦" data-z="下次起音  ↦"></button>
     </div>
     <p id="warning" role="status"></p>
+    <div class="share">
+      <span data-e="Share the current track and time" data-z="分享当前音轨和播放位置"></span>
+      <button id="share" class="pill" data-e="Copy link" data-z="复制链接"></button>
+      <span role="status" id="copied"></span>
+      <input id="permalink" aria-label="Listening link / 听音链接" readonly hidden>
+    </div>
     <div id="moments">
       <button data-t=".67" data-p="72"><b>00:01</b><span data-e="The first glass" data-z="第一只水晶杯"></span></button>
       <button data-t="4.01" data-p="1"><b>00:04</b><span data-e="First violin, chair 01" data-z="第一小提琴第 1 席"></span></button>
