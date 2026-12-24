@@ -2,7 +2,15 @@
 
 **简体中文 · [English](README.md)**　/　[72 席名单](data/chairs.csv) · [逐席分谱](data/parts.csv) · [逐帧记录](data/frames.csv)
 
-![ChatGPT 管弦乐团《第 72 席》英文海报。白猫举起两支小槌，面前是一排水晶杯。](docs/img/poster.jpg)
+### [▶ 进入互动听音室，任选 72 位乐手独听](https://cuimao777.github.io/the-72nd-chair/?lang=zh)
+
+[听第 72 席的水晶杯](https://cuimao777.github.io/the-72nd-chair/?lang=zh&seat=72&t=81.75#hall)　·　[听同一时刻的全团](https://cuimao777.github.io/the-72nd-chair/?lang=zh&t=81.75#hall)　·　[English player](https://cuimao777.github.io/the-72nd-chair/?lang=en)
+
+点击 **▶** 开始播放。点舞台上的座位，或在下拉菜单选一位乐手，就能在当前时刻听到它的独立音轨。点 **全团** 切回合奏。遇到休止可按 **下次起音**，也可以直接点下方分谱图的任意一行。用 **复制链接** 把这个席位、这一秒分享给朋友。
+
+**推荐先听 01:22。** 发条停下后，是哪只猫让乐团重新响起来？试着在水晶杯和全团之间来回切换。网页版保留每席的完整休止，独听有固定监听增益。无需登录或安装软件。
+
+[![ChatGPT 管弦乐团《第 72 席》英文海报。点击图片进入中文听音室。](docs/img/poster.jpg)](https://cuimao777.github.io/the-72nd-chair/?lang=zh)
 
 **一场为 72 位虚拟乐手写的圣诞夜音乐会。** 有只猫整晚只出手 12 次，另一只要演奏 427 次。到 01:19.755，发条停了。全团 2.310 秒没有新的起音。第一个打破寂静的，是坐在一排水晶杯前的小白猫。
 

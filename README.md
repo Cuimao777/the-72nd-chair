@@ -2,7 +2,15 @@
 
 **[简体中文](README.zh-CN.md) · English**　/　[All 72 chairs](data/chairs.csv) · [Playing parts](data/parts.csv) · [Film log](data/frames.csv)
 
-![The ChatGPT Orchestra. A white kitten raises two mallets over its crystal glasses.](docs/img/poster.jpg)
+### [▶ Open the listening room · Solo any of 72 musicians](https://cuimao777.github.io/the-72nd-chair/?lang=en)
+
+[Hear chair 72 on crystal glasses](https://cuimao777.github.io/the-72nd-chair/?lang=en&seat=72&t=81.75#hall) · [Hear the same moment in the hall](https://cuimao777.github.io/the-72nd-chair/?lang=en&t=81.75#hall) · [中文听音室](https://cuimao777.github.io/the-72nd-chair/?lang=zh)
+
+Press **▶**, then choose a seat on the stage or in the menu. **Orchestra** brings the whole ensemble back at the same point in the piece. **Next cue** skips to the selected player’s next entrance. Click a row in the score to listen there. **Copy link** shares the track and the exact spot you picked.
+
+**Start at 01:22.** When the clock stops, which cat brings the orchestra back? Switch between the glasses and the hall. Each solo preserves the rests and uses a fixed listening gain. No sign-in or installation required.
+
+[![The ChatGPT Orchestra. Click the poster to enter the listening room.](docs/img/poster.jpg)](https://cuimao777.github.io/the-72nd-chair/?lang=en)
 
 **A Christmas Eve concert for 72 virtual musicians.** One cat has only twelve cues. Another has 427. At 01:19.755, the clockwork stalls. For 2.310 seconds nobody starts a note. The first player back is a small white cat at a row of crystal glasses.
 
