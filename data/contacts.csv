@@ -1,0 +1,8 @@
+constraint,name_zh,tests,p98_mm,max_mm,peak_frame
+crystal_mallet,水晶杯与槌头,147,0.41569,0.44318,2210
+harp_wrist_plane,竖琴手腕目标平面,326,0.78183,0.94765,668
+bow_axial,弓毛轴向,5993,0.25173,0.55126,710
+celesta_lateral,钢片琴键横向,203,0.29965,0.34617,3043
+drum_height,鼓面高度,464,0.2444,0.43098,1690
+cymbal_axial,碰钹轴向间距,8,0.3661,0.37026,2822
+trumpet_valves,小号活塞行程,491,0.06027,0.18576,1004

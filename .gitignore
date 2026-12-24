@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+runs/
+outputs/
+*.blend
+*.blend1
+*.zip
+*.mp4
+*.mkv
+*.mov
+*.flac
+*.wav

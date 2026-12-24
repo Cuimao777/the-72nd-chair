@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.m4a binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.svg text

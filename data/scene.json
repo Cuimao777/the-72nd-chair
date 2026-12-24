@@ -1,0 +1,86 @@
+{
+  "blender": "5.3.1",
+  "build": "6dba84d904e6",
+  "cycles": {
+    "adaptive_min_samples": 40,
+    "adaptive_threshold": 0.0094,
+    "diffuse_bounces": 5,
+    "filter_width": 1.58,
+    "glossy_bounces": 5,
+    "max_bounces": 10,
+    "samples": 384,
+    "seed": 0,
+    "transmission_bounces": 8,
+    "transparent_max_bounces": 13,
+    "use_animated_seed": false
+  },
+  "hair": {
+    "brim": {
+      "data": 1,
+      "placed": 28251000,
+      "placed_points": 84753000,
+      "placements": 219,
+      "stored": 129000,
+      "stored_points": 387000
+    },
+    "coat": {
+      "data": 15,
+      "placed": 26880900,
+      "placed_points": 80642700,
+      "placements": 219,
+      "stored": 3210600,
+      "stored_points": 9631800
+    },
+    "cuff": {
+      "data": 8,
+      "placed": 2350600,
+      "placed_points": 7051800,
+      "placements": 146,
+      "stored": 128800,
+      "stored_points": 386400
+    },
+    "ear": {
+      "data": 16,
+      "placed": 12877200,
+      "placed_points": 38631600,
+      "placements": 146,
+      "stored": 1411200,
+      "stored_points": 4233600
+    },
+    "pom": {
+      "data": 1,
+      "placed": 7621200,
+      "placed_points": 22863600,
+      "placements": 219,
+      "stored": 34800,
+      "stored_points": 104400
+    },
+    "tail": {
+      "data": 16,
+      "placed": 2365200,
+      "placed_points": 7095600,
+      "placements": 73,
+      "stored": 518400,
+      "stored_points": 1555200
+    }
+  },
+  "scene": {
+    "actions": 3558,
+    "collections": 217,
+    "materials": 227,
+    "meshes": 868,
+    "object_types": {
+      "CAMERA": 64,
+      "CURVES": 1022,
+      "EMPTY": 734,
+      "LIGHT": 178,
+      "MESH": 5236
+    },
+    "objects": 7234,
+    "packed_sounds": 81,
+    "polygons": 4769186,
+    "vertices": 4924328
+  },
+  "shutter": 0.368,
+  "view": "AgX"
+}
