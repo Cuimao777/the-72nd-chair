@@ -1,0 +1,186 @@
+{
+  "ablation": {
+    "cloth_over_bare_pct": 15.9073,
+    "coat_over_bare_pct": 45.34476,
+    "condition_medians_s": {
+      "bare": 23.84665,
+      "cloth": 28.17715,
+      "coat": 36.182,
+      "full": 37.0683
+    },
+    "full_over_coat_pct": 2.570625,
+    "group_pct": {
+      "ensemble": 42.7759,
+      "instrument": 54.742457,
+      "portrait": 68.087794,
+      "story": 48.646858
+    },
+    "maximum_pct": 81.401066,
+    "minimum_pct": 18.255195,
+    "paired_added_s": 11.70315,
+    "paired_increase_pct": 50.022272,
+    "resampling_interval_pct": [
+      45.490289,
+      54.662492
+    ],
+    "scored": 192,
+    "warmups": 64,
+    "windows": 16
+  },
+  "excerpt": {
+    "chairs_with_cues": 72,
+    "cues": 392,
+    "cues_by_bus": {
+      "1": 231,
+      "2": 57,
+      "3": 52,
+      "4": 20,
+      "5": 26,
+      "6": 6
+    },
+    "duration_seconds": 2.0,
+    "peak_difference_24bit_steps": 0,
+    "sample_peaks_24bit_steps": [
+      7013158,
+      4983635,
+      3087853,
+      3668443,
+      3422394,
+      4269921,
+      388997,
+      2985745,
+      62
+    ],
+    "sample_peaks_dbfs": [
+      -1.555526,
+      -4.522873,
+      -8.680666,
+      -7.184162,
+      -7.787198,
+      -5.865401,
+      -26.674873,
+      -8.972744,
+      -102.625964
+    ],
+    "start_seconds": 117.5,
+    "stereo_frames": 96000
+  },
+  "render": {
+    "aggregate_s_per_frame": 5.529858,
+    "frame_references": 13752,
+    "frames": 3534,
+    "gpu": {
+      "0": {
+        "finish": 19189.558721,
+        "frames": 388,
+        "start": 3035.832024
+      },
+      "1": {
+        "finish": 19212.093141,
+        "frames": 390,
+        "start": 3036.554512
+      },
+      "2": {
+        "finish": 19182.333079,
+        "frames": 383,
+        "start": 3036.485096
+      },
+      "3": {
+        "finish": 19199.455013,
+        "frames": 390,
+        "start": 3036.543092
+      },
+      "4": {
+        "finish": 19539.038965,
+        "frames": 474,
+        "start": 1143.90723
+      },
+      "5": {
+        "finish": 19537.526941,
+        "frames": 509,
+        "start": 0.0
+      },
+      "6": {
+        "finish": 19536.522507,
+        "frames": 505,
+        "start": 0.245342
+      },
+      "7": {
+        "finish": 19542.516818,
+        "frames": 495,
+        "start": 0.444383
+      }
+    },
+    "mean_frame_s": 39.65047,
+    "median_frame_s": 39.92005,
+    "p95_frame_s": 48.325335,
+    "png_bytes": 40366448848,
+    "render_wall_s": 19542.516818,
+    "same_shot_only": true,
+    "shots": 64,
+    "worker_hours": 38.923545
+  },
+  "scene": {
+    "cast": {
+      "audience": 146,
+      "conductor": 1,
+      "player": 72
+    },
+    "contact_checks": 7632,
+    "feline_curves": 42123300,
+    "hair": {
+      "data": 57,
+      "placed": 80346100,
+      "placements": 1022,
+      "stored": 5432800
+    },
+    "hat_curves": 35872200,
+    "hat_pct": 44.647096,
+    "selected_motion_frames": 967542,
+    "textile_curves": 38222800,
+    "wrist_anchors": 38097
+  },
+  "score": {
+    "chairs": 72,
+    "cues": 13657,
+    "family_cues": {
+      "brass": 1639,
+      "crystal": 147,
+      "harp_keys": 530,
+      "percussion": 726,
+      "strings": 8729,
+      "winds": 1886
+    },
+    "featured_players": 25,
+    "featured_shots": 35,
+    "gap_from_stop_marker_s": 2.31,
+    "instruments": 20,
+    "new_phrase_regions": 77,
+    "next_chair": 66,
+    "next_chair_sample": 4119294,
+    "offset_in_frame": 1137,
+    "pcm_hashes_on_record": 72,
+    "players_with_new_regions": 35,
+    "restart_frame": 1970,
+    "restart_sample": 3939137,
+    "samples_per_frame": 2000,
+    "second_attack_difference_ms": 8.833333,
+    "second_attack_difference_samples": 424,
+    "solo_attacks_before_next_chair": 7,
+    "unique_onset_lists": 72,
+    "until_next_chair_s": 3.753271
+  },
+  "stability": {
+    "pixel_observations": 13785183,
+    "raw_delta": 2.715348,
+    "raw_detail": 4.750724,
+    "settled_delta": 1.563311,
+    "settled_delta_drop_pct": 42.42685,
+    "settled_detail": 4.512093,
+    "settled_detail_retained_pct": 94.976962,
+    "video_delta": 1.715122,
+    "video_delta_drop_pct": 36.836,
+    "video_detail": 4.543094,
+    "windows": 10
+  }
+}

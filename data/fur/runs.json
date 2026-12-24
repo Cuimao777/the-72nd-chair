@@ -1,0 +1,86 @@
+[
+  {
+    "lane": 0,
+    "blender": "5.3.1",
+    "build": "6dba84d904e6",
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "backend": "OPTIX",
+    "warmup": 1,
+    "samples": 384,
+    "resolution_pct": 100,
+    "smoke": false,
+    "placements": {
+      "coat": 438,
+      "cloth": 584
+    },
+    "windows": [
+      54,
+      145,
+      341,
+      13
+    ]
+  },
+  {
+    "lane": 1,
+    "blender": "5.3.1",
+    "build": "6dba84d904e6",
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "backend": "OPTIX",
+    "warmup": 1,
+    "samples": 384,
+    "resolution_pct": 100,
+    "smoke": false,
+    "placements": {
+      "coat": 438,
+      "cloth": 584
+    },
+    "windows": [
+      587,
+      648,
+      1184,
+      1921
+    ]
+  },
+  {
+    "lane": 2,
+    "blender": "5.3.1",
+    "build": "6dba84d904e6",
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "backend": "OPTIX",
+    "warmup": 1,
+    "samples": 384,
+    "resolution_pct": 100,
+    "smoke": false,
+    "placements": {
+      "coat": 438,
+      "cloth": 584
+    },
+    "windows": [
+      1309,
+      2859,
+      1606,
+      3179
+    ]
+  },
+  {
+    "lane": 3,
+    "blender": "5.3.1",
+    "build": "6dba84d904e6",
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "backend": "OPTIX",
+    "warmup": 1,
+    "samples": 384,
+    "resolution_pct": 100,
+    "smoke": false,
+    "placements": {
+      "coat": 438,
+      "cloth": 584
+    },
+    "windows": [
+      1977,
+      3251,
+      3133,
+      3466
+    ]
+  }
+]

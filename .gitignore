@@ -13,3 +13,4 @@ outputs/
 *.mov
 *.flac
 *.wav
+!examples/tutti/*.wav
